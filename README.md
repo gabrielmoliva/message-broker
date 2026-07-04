@@ -1,0 +1,1 @@
+A simple messaging application written in Java with Spring Boot.
